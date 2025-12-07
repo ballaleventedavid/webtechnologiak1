@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Könyvek - Harry Potter Könyvesbolt</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Könyvkínálat</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="konyvek.html">Könyvek</a></li>
+            <li><a href="galeria.html">Galéria</a></li>
+            <li><a href="kapcsolat.html">Rendelés</a></li>
+            <li><a href="media.html">Videók</a></li>
+        </ul>
+    </nav>
+
+    <div class="tarolo" id="konyvek-tarolo">
+        <article style="width: 100%; flex: auto;">
+            <h2>Elérhető Kötetek</h2>
+            <p>A táblázat mutatja aktuális készletet a boltban. A lista betöltéséhez kattintson a
+                lenti gombra.</p>
+
+            <button id="konyvek-betoltese">Lista Frissítése</button>
+
+            <table id="konyvek-tabla">
+                <thead>
+                    <tr>
+                        <th>Cím</th>
+                        <th>Szerző</th>
+                        <th>Kiadás éve</th>
+                        <th>Kategória</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Ide tölti be az adatokat elvileg -->
+                    <tr>
+                        <td colspan="4" style="text-align:center; color: #777;">Az adatok betöltésre várnak</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+    </div>
+
+    <footer>
+        <p>Harry Potter Könyvesbolt</p>
+    </footer>
+
+</body>
+
+</html>

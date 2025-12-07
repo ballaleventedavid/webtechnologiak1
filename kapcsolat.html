@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendelés - Harry Potter Könyvesbolt</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rendelés</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="konyvek.html">Könyvek</a></li>
+            <li><a href="galeria.html">Galéria</a></li>
+            <li><a href="kapcsolat.html">Rendelés</a></li>
+            <li><a href="media.html">Videók</a></li>
+        </ul>
+    </nav>
+
+    <div class="tarolo">
+        <article style="width: 100%; flex: auto;">
+            <h2>Könyv megrendelése</h2>
+            <p>Töltse ki az űrlapot a rendelés leadásához.</p>
+
+            <form id="rendeles-urlap">
+                <label for="nev">Teljes Név:</label>
+                <input type="text" id="nev" name="nev" placeholder="Pl. Balla Levente Dávid">
+                <span class="hiba-uzenet"></span>
+
+                <label for="email">E-mail Cím:</label>
+                <input type="email" id="email" name="email" placeholder="pelda@gmail.com" list="email-szolgaltatok">
+                <datalist id="email-szolgaltatok">
+                    <option value="@gmail.com">
+                    <option value="@freemail.hu">
+                    <option value="@citromail.hu">
+                    <option value="@outlook.com">
+                </datalist>
+
+                <label for="szallitas-datum">Kért szállítási dátum:</label>
+                <input type="date" id="szallitas-datum" name="szallitas-datum">
+
+                <!-- Egyedi borítós rész -->
+                <p>Szeretne egyedi borítót?</p>
+                <input type="checkbox" id="egyedi-borito" name="egyedi-borito">
+                <label for="egyedi-borito" style="display:inline; font-weight: normal;">Igen, kérek egyedi
+                    borítót</label>
+                <br><br>
+
+                <div id="szin-valaszto-container" style="display: none;">
+                    <label for="szin">Egyedi borító színe:</label>
+                    <input type="color" id="szin" name="szin" value="#740001">
+                </div>
+
+                <p>Hírlevélre feliratkozás</p>
+                <input type="radio" id="igen" name="hirlevel" value="igen" checked>
+                <label for="igen" style="display:inline; font-weight: normal;">Igen</label>
+                <input type="radio" id="nem" name="hirlevel" value="nem">
+                <label for="nem" style="display:inline; font-weight: normal;">Nem</label>
+                <br><br>
+
+                <!-- <input type="checkbox" id="aszf" name="aszf">
+                <label for="aszf" style="display:inline; font-weight: normal;">Elfogadom az Adatvédelmi
+                    Tájékoztatót</label>
+                <br><br> -->
+
+                <label for="uzenet">Megjegyzés a futárnak:</label>
+                <textarea id="uzenet" name="uzenet" rows="5"></textarea>
+                <span class="hiba-uzenet"></span>
+
+                <button type="submit">Rendelés leadása</button>
+                <button type="reset">Mégse</button>
+            </form>
+        </article>
+    </div>
+
+    <footer>
+        <p>Harry Potter Könyvesbolt</p>
+    </footer>
+
+</body>
+
+</html>
