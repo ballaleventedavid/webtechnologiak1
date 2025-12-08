@@ -110,11 +110,11 @@ $(document).ready(function () {
     });
 
     // Mindig frissul igy a jelenlegi ev
-    var mostaniEv = new Date().getFullYear();
-    $("footer p").append(" | " + mostaniEv);
+    /*var mostaniEv = new Date().getFullYear();
+    $("footer p").append(" " + mostaniEv);*/
 });
 
-// YouTube Videó vezérlés (IFrame API) - GLOBÁLIS HATÓKÖR
+// YouTube Videó vezérlés
 var lejatszo;
 
 function onYouTubeIframeAPIReady() {
