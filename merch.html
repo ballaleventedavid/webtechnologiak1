@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varázstárgyak - Harry Potter Könyvesbolt</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Egyedi termékek</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="konyvek.html">Könyvek</a></li>
+            <li><a href="galeria.html">Galéria</a></li>
+            <li><a href="kapcsolat.html">Rendelés</a></li>
+            <li><a href="media.html">Videók</a></li>
+            <li><a href="merch.html">Egyedi termékek</a></li>
+            <li><a href="faq.html">GYIK</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <article style="width: 100%;">
+            <h2>Különlegességek</h2>
+            <p>Válogasson egyedi termékeink közül is mostantól!</p>
+
+            <button id="load-merch-btn">Termékek betöltése</button>
+
+            <div id="cart-info" style="float: right; font-weight: bold; font-size: 1.2rem; color: #2c3e50;">
+                Kosár: <span id="cart-count">0</span> db
+            </div>
+
+            <div style="clear: both;"></div>
+
+            <div id="merch-container" class="merch-grid">
+            </div>
+
+            <div id="special-offer">
+                <h3>Nyerjen kedvezményt</h3>
+                <button id="discount-btn">Szerencsekerék pörgetése</button>
+                <div id="discount-result"></div>
+            </div>
+
+        </article>
+    </div>
+
+    <footer>
+        <p>Harry Potter Könyvesbolt</p>
+    </footer>
+
+</body>
+
+</html>

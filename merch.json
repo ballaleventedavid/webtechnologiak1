@@ -1,0 +1,24 @@
+{
+    "products": [
+        {
+            "name": "Harry varázspálcája",
+            "price": "5000 Ft",
+            "image": "https://spinkids.hu/3322-pdt_540/harry-potter-harry-varazspalcaja.webp"
+        },
+        {
+            "name": "Griffendél ruha",
+            "price": "12000 Ft",
+            "image": "https://i.pepita.hu/images/product/12092777/harry-potter-griffendel-jelmez-kontos-nyakkendo-sal-7-9-eves_92326655_500x500.webp"
+        },
+        {
+            "name": "Nyaklánc",
+            "price": "8500 Ft",
+            "image": "https://cdn.myshoptet.com/usr/www.heliumking.hu/user/shop/big/37273_ewnx0023-480.jpg?66da48d9"
+        },
+        {
+            "name": "Bagoly",
+            "price": "4500 Ft",
+            "image": "https://maxie.hu/cdn/shop/products/H1d72581dcb3043a7a32ffa850164fbf3Q_700x.jpg?v=1680707302"
+        }
+    ]
+}

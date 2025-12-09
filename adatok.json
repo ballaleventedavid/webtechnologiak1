@@ -1,46 +1,46 @@
 {
-    "konyvek": [
+    "books": [
         {
-            "cim": "Harry Potter és a Bölcsek Köve",
-            "szerzo": "J.K. Rowling",
-            "ev": 1997,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Bölcsek Köve",
+            "author": "J.K. Rowling",
+            "year": 1997,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és a Titkok Kamrája",
-            "szerzo": "J.K. Rowling",
-            "ev": 1998,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Titkok Kamrája",
+            "author": "J.K. Rowling",
+            "year": 1998,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és az Azkabani Fogoly",
-            "szerzo": "J.K. Rowling",
-            "ev": 1999,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és az Azkabani Fogoly",
+            "author": "J.K. Rowling",
+            "year": 1999,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és a Tűz Serlege",
-            "szerzo": "J.K. Rowling",
-            "ev": 2000,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Tűz Serlege",
+            "author": "J.K. Rowling",
+            "year": 2000,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és a Főnix Rendje",
-            "szerzo": "J.K. Rowling",
-            "ev": 2003,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Főnix Rendje",
+            "author": "J.K. Rowling",
+            "year": 2003,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és a Félvér Herceg",
-            "szerzo": "J.K. Rowling",
-            "ev": 2005,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Félvér Herceg",
+            "author": "J.K. Rowling",
+            "year": 2005,
+            "category": "Fantasy"
         },
         {
-            "cim": "Harry Potter és a Halál Ereklyéi",
-            "szerzo": "J.K. Rowling",
-            "ev": 2007,
-            "kategoria": "Fantasy"
+            "title": "Harry Potter és a Halál Ereklyéi",
+            "author": "J.K. Rowling",
+            "year": 2007,
+            "category": "Fantasy"
         }
     ]
 }

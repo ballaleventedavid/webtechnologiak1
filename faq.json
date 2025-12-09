@@ -1,0 +1,20 @@
+{
+    "questions": [
+        {
+            "question": "Mennyi a szállítási idő?",
+            "answer": "Általában 1-3 munkanapon belül kézbesítünk Magyarország területén."
+        },
+        {
+            "question": "Van garancia?",
+            "answer": "Igen, minden extra termékre 1 év garanciát vállalunk törés ellen."
+        },
+        {
+            "question": "Hogyan működik a visszaküldés?",
+            "answer": "30 napon belül bármilyen sértetlen terméket visszaveszünk."
+        },
+        {
+            "question": "Hol van az üzlet?",
+            "answer": "Miskolcon számos helyen megtalálhatóak vagyunk, akár a két plázában is."
+        }
+    ]
+}
